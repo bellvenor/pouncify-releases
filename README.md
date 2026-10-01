@@ -1,56 +1,60 @@
-# Pouncify — marketplace alerts from your own computer
+<!-- The README of github.com/bellvenor/pouncify-releases — a PROMOTION page. Edit HERE, never on GitHub: scripts/publish-releases-readme.sh publishes it; website/hash_assets.py stamps the button images; tests/test_releases_readme.py pins its facts and links. -->
+# Pouncify — Facebook Marketplace, Craigslist, OfferUp & Kijiji alerts on your phone
 
-**Pouncify** is a free desktop app for Windows and macOS that watches **Facebook Marketplace, Craigslist, OfferUp (US) and Kijiji (Canada)** for whatever you are hunting and alerts you within minutes of a fresh local listing — on Telegram, email, Discord, or as a push to the free iPhone and Android companion apps. It runs on your own computer, needs no account, works without a Facebook login, and keeps your searches and listings on your machine.
+**Be first to every local deal.** Pouncify is a free desktop app for Windows and macOS that watches **Facebook Marketplace, Craigslist, OfferUp (US) and Kijiji (Canada)** for whatever you're hunting, and alerts your phone minutes after a fresh local listing.
 
-Website and guides: **https://pouncify.com** · Made by Bellvenor LLC.
+Free to start · No account · Your data stays on your computer — **[pouncify.com](https://pouncify.com)**
 
-## Download
+[<img width="240" alt="Download for Windows" src="https://pouncify.com/assets/button-download-windows.svg?v=2b8a8b516a57">](https://pouncify.com/download/windows) &nbsp; [<img width="240" alt="Download for macOS" src="https://pouncify.com/assets/button-download-mac.svg?v=500df281b5a4">](https://pouncify.com/download/mac)
 
-| Platform | Get it |
+| Your device | Get Pouncify |
 |---|---|
-| Windows 10 / 11 (64-bit) | [Download the installer](https://pouncify.com/download/windows) — signed, publisher *Bellvenor LLC* |
-| macOS on Apple Silicon (M1 or later) | [Download the disk image](https://pouncify.com/download/mac) — signed and notarized |
-| iPhone | [App Store](https://apps.apple.com/us/app/pouncify/id6803710330) — companion app, pairs with the desktop app |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.bellvenor.pouncify) — companion app, pairs with the desktop app |
+| **Windows** 10 or 11 (64-bit) | [Windows installer](https://pouncify.com/download/windows) — signed by Bellvenor LLC |
+| **Mac** with Apple silicon (M1 or later) | [Mac disk image](https://pouncify.com/download/mac) — notarized by Apple |
+| **iPhone** | [App Store](https://apps.apple.com/us/app/pouncify/id6803710330) — free, pairs with your computer |
+| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.bellvenor.pouncify) — free, pairs with your computer |
 
-Every file of the current release is on the [latest release](https://github.com/bellvenor/pouncify-releases/releases/latest) page. Install steps, including the one-time Windows SmartScreen note and phone pairing: **https://pouncify.com/download**.
+Install steps and phone pairing: **[pouncify.com/download](https://pouncify.com/download)**
 
-## What this repository is
+## Why Pouncify
 
-The **download and auto-update host** for Pouncify. It holds installers and update manifests only — no source code:
-
-- `Pouncify-Setup-x.y.z.exe` — Windows installer
-- `Pouncify-x.y.z-arm64.dmg` / `.zip` — macOS, Apple Silicon
-- `latest.yml` / `latest-mac.yml` — auto-update manifests read by the installed app
-
-Installed apps check this repository automatically and update in the background; the tray or menu-bar menu has a **Check for updates** entry if you want to force one.
+- **First to new listings.** Alerts arrive within minutes of a listing going live, with the photo, price, location and a link straight to it.
+- **One search, every marketplace.** A single saved search covers Facebook Marketplace, Craigslist, OfferUp and Kijiji at once.
+- **Only fresh listings.** Pouncify alerts on genuinely new listings and tracks price drops and relists.
+- **Alerts where you want them.** Push alerts in the free iPhone and Android apps, or Telegram, email and Discord.
+- **Anything people sell locally.** Furniture, tools, bikes, cameras, baby gear, PC parts, appliances — and vehicles, with make, model, year, trim and price history.
+- **Private by design.** Your searches, listings and location stay on your own computer. [Privacy in plain language](https://pouncify.com/privacy)
 
 ## How it works
 
-1. Install Pouncify on your computer and add a search: what you are looking for, where, and how far you will travel. One search covers every marketplace that serves your country.
-2. Pick where alerts go — Telegram, email, Discord or the phone app — review the pacing limits, and turn the schedule on.
-3. Your computer checks each marketplace on the schedule you set, reads every listing's real posting time, and alerts you only when a listing is genuinely new — not a stale repost. Price drops and relists are tracked; likely scams and wanted ads are badged.
+1. Install Pouncify on your Windows or Mac computer.
+2. Save a search: what you want, where, and how far you'll travel.
+3. Pouncify watches from the tray or menu bar while your computer is on, and alerts your phone wherever you are.
 
-Any category people sell for local pickup can be watched: furniture, tools, bikes, cameras, baby gear, PC parts, appliances. Vehicles are one especially deep category, with make, model, year and price history.
+## FAQ
 
-## Plainly
+**How do I get notified of new Facebook Marketplace listings?**
+Save a search in Pouncify, and it alerts your phone minutes after a matching listing goes live. [Step-by-step guide](https://pouncify.com/get-notified-new-facebook-marketplace-listings)
 
-- The computer does the watching and must be on; the phone apps pair with it and show its listings, alerts and searches.
-- Alerts arrive within minutes, not seconds — the app paces its checks to keep your marketplace accounts and your connection safe, and you control that pace.
-- Read-only: it never messages sellers, posts, bids or buys.
-- Free to start (one saved search across every marketplace, alerts on every channel, no card, no account). One paid plan unlocks more searches and around-the-clock checking, bought inside the desktop app.
-- Privacy in plain language: **https://pouncify.com/privacy**
+**Which marketplaces does Pouncify watch?**
+Facebook Marketplace, Craigslist, OfferUp (United States) and Kijiji (Canada). Pouncify only offers the marketplaces that operate in your region.
+
+**Does it work without a Facebook account?**
+Yes. Facebook Marketplace works without one, and Craigslist, OfferUp and Kijiji need no account. Signing in to Facebook is optional and finds more listings.
+
+**Can I get alerts on my phone?**
+Yes. Free Pouncify apps for iPhone and Android pair with the desktop app: you scan a QR code once, then get push alerts and can manage searches from anywhere. Telegram, email and Discord alerts work on any phone as well.
 
 ## Guides
 
-- [Facebook Marketplace alerts](https://pouncify.com/facebook-marketplace-alerts) · [Facebook Marketplace notifications not working?](https://pouncify.com/facebook-marketplace-notifications-not-working) · [How to get notified of new Facebook Marketplace listings](https://pouncify.com/get-notified-new-facebook-marketplace-listings)
-- [Craigslist alerts](https://pouncify.com/craigslist-alerts) · [Craigslist email alerts: what to do when they stop](https://pouncify.com/craigslist-email-alerts)
-- [OfferUp alerts](https://pouncify.com/offerup-alerts) · [OfferUp notifications not working?](https://pouncify.com/offerup-notifications-not-working)
-- [Kijiji alerts](https://pouncify.com/kijiji-alerts) · [Kijiji alerts not working?](https://pouncify.com/kijiji-alerts-not-working)
-- [Marketplace alerts without sharing your Facebook login](https://pouncify.com/marketplace-alerts-without-sharing-your-facebook-login) · [About Pouncify](https://pouncify.com/about)
+- **Facebook Marketplace:** [Facebook Marketplace alerts](https://pouncify.com/facebook-marketplace-alerts) · [Facebook Marketplace notifications not working?](https://pouncify.com/facebook-marketplace-notifications-not-working) · [Marketplace alerts without sharing your Facebook login](https://pouncify.com/marketplace-alerts-without-sharing-your-facebook-login)
+- **Craigslist:** [Craigslist alerts](https://pouncify.com/craigslist-alerts) · [Craigslist email alerts: what to do when they stop](https://pouncify.com/craigslist-email-alerts)
+- **OfferUp:** [OfferUp alerts](https://pouncify.com/offerup-alerts) · [OfferUp notifications not working?](https://pouncify.com/offerup-notifications-not-working)
+- **Kijiji:** [Kijiji alerts](https://pouncify.com/kijiji-alerts) · [Kijiji alerts not working?](https://pouncify.com/kijiji-alerts-not-working)
+- **All guides:** [pouncify.com/guides](https://pouncify.com/guides)
 
-## Support
+---
 
-support@pouncify.com · https://pouncify.com
+[pouncify.com](https://pouncify.com) · support@pouncify.com · Made by Bellvenor LLC
 
 Pouncify is an independent application and is not affiliated with, endorsed by, or sponsored by Facebook, Craigslist, OfferUp or Kijiji; marketplace names are trademarks of their respective owners.
