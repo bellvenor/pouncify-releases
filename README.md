@@ -40,7 +40,7 @@ Save a search in Pouncify, and it alerts your phone minutes after a matching lis
 Facebook Marketplace, Craigslist, OfferUp (United States) and Kijiji (Canada). Pouncify only offers the marketplaces that operate in your region.
 
 **Does it work without a Facebook account?**
-Yes. Facebook Marketplace works without one, and Craigslist, OfferUp and Kijiji need no account. Signing in to Facebook is optional and finds more listings.
+Yes. Facebook Marketplace works without one, and Craigslist, OfferUp and Kijiji need no account. Signing in to Facebook is optional and finds more, fresher listings over a bigger radius.
 
 **Can I get alerts on my phone?**
 Yes. Free Pouncify apps for iPhone and Android pair with the desktop app: you scan a QR code once, then get push alerts and can manage searches from anywhere. Telegram, email and Discord alerts work on any phone as well.
