@@ -5,12 +5,12 @@
 
 Free to start · No account · Your data stays on your computer — **[pouncify.com](https://pouncify.com)**
 
-[<img width="240" alt="Download for Windows" src="https://pouncify.com/assets/button-download-windows.svg?v=2b8a8b516a57">](https://pouncify.com/download/windows) &nbsp; [<img width="240" alt="Download for macOS" src="https://pouncify.com/assets/button-download-mac.svg?v=500df281b5a4">](https://pouncify.com/download/mac)
+[<img width="240" alt="Download for Windows" src="https://pouncify.com/assets/button-download-windows.svg?v=2b8a8b516a57">](https://pouncify.com/download/windows) &nbsp; [<img width="240" alt="Mac with Apple silicon" src="https://pouncify.com/assets/button-download-mac.svg?v=d1ed7f83fea7">](https://pouncify.com/download/mac) &nbsp; [<img width="240" alt="Mac with Intel" src="https://pouncify.com/assets/button-download-mac-intel.svg?v=7f2b2387e644">](https://pouncify.com/download/mac-intel)
 
 | Your device | Get Pouncify |
 |---|---|
 | **Windows** 10 or 11 (64-bit) | [Windows installer](https://pouncify.com/download/windows) — signed by Bellvenor LLC |
-| **Mac** with Apple silicon (M1 or later) | [Mac disk image](https://pouncify.com/download/mac) — notarized by Apple |
+| **Mac** (macOS 13 or later) | [Apple silicon disk image](https://pouncify.com/download/mac) · [Intel disk image](https://pouncify.com/download/mac-intel) — notarized by Apple |
 | **iPhone** | [App Store](https://apps.apple.com/us/app/pouncify/id6803710330) — free, pairs with your computer |
 | **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.bellvenor.pouncify) — free, pairs with your computer |
 
@@ -48,7 +48,7 @@ Yes. Free Pouncify apps for iPhone and Android pair with the desktop app: you sc
 ## Guides
 
 - **Facebook Marketplace:** [Facebook Marketplace alerts](https://pouncify.com/facebook-marketplace-alerts) · [Facebook Marketplace notifications not working?](https://pouncify.com/facebook-marketplace-notifications-not-working) · [Marketplace alerts without sharing your Facebook login](https://pouncify.com/marketplace-alerts-without-sharing-your-facebook-login)
-- **Craigslist:** [Craigslist alerts](https://pouncify.com/craigslist-alerts) · [Craigslist email alerts: what to do when they stop](https://pouncify.com/craigslist-email-alerts)
+- **Craigslist:** [Craigslist alerts](https://pouncify.com/craigslist-alerts) · [Craigslist alerts not working?](https://pouncify.com/craigslist-alerts-not-working)
 - **OfferUp:** [OfferUp alerts](https://pouncify.com/offerup-alerts) · [OfferUp notifications not working?](https://pouncify.com/offerup-notifications-not-working)
 - **Kijiji:** [Kijiji alerts](https://pouncify.com/kijiji-alerts) · [Kijiji alerts not working?](https://pouncify.com/kijiji-alerts-not-working)
 - **All guides:** [pouncify.com/guides](https://pouncify.com/guides)
